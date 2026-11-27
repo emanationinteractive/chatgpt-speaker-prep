@@ -16,7 +16,7 @@
   ⚙️ 2_speaker_prep_prompt.txt .. Paste SECOND. The actual tool.
   💣 LOAD_ALL.txt ............. Full load in one paste. Use this
                                  OR the prompt file. Not both.
-  📖 Speaker_Prep_Guide.pdf ... Full docs. 10 pages. Read this.
+  📖 GUIDE.md ................. Full docs. 10 pages. Read this.
   🃏 3_Live_Talk_Cue_Cards.md ... Emoji cheat sheet for live talks.
   📄 README.txt ............... You're here. Hi. 👋
 
@@ -50,8 +50,8 @@
 
 📁 YOUR DATA FOLDER:
 
-  Also included: My_Speaker_Data.zip
-  Unzip it somewhere. That's YOUR filing cabinet.
+  Included in this download: my_speaker_data/
+  That's YOUR filing cabinet — it's already here, no unzipping needed.
 
   📝 my_speaker_data/my_notecards/ ....... Your saved notecards
   📊 my_speaker_data/my_outline/ ......... Your talk outlines (v1, v2, v3...)
